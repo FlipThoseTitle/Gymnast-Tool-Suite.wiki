@@ -1,5 +1,7 @@
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/46d4c538-a727-4a33-8b4b-e1956e54e661" />
 
+***This addon is for Blender 4.4+ and does not support previous version.***
+
 ## What is Gymnast Tool Suite?
 Gymnast Tool Suite is a free and open-source Blender add-on designed to simplify the modding process for Vector and Shadow Fight 2, by providing a more streamlined workflow for creating custom animations and models. This tool contains 3 main tools; Animation Tool, Model Tool and XML Tool.
 
