@@ -11,5 +11,6 @@ This is the documentation for Gymnast Tool Suite and aims to help make the most 
 
 along with explanations for every setting, and export option available to guide through every step, from getting familar with the UI to integrating your custom content into the game.
 
+### Next Steps
 Addon Installation
 
