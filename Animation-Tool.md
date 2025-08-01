@@ -10,11 +10,11 @@ This is the path directing to the XML file, which is separated into two types:
 - Dependencies XML - skeleton of the model (Ex. skeleton.xml or 0.xml)
 - Model XML - the model itselves, such as hunter.xml, barrier_3.xml, and weapon_baton.xml
 
-#### Dependencies (OPTIONAL)
+#### Dependencies
 Dependencies XML is an XML containing node that the Model XML will be referencing from. For example; body.xml contains the capsule that is referencing the nodes/edges/figures from the Dependencies XML.
 
-#### Model XML
-Model XML is a model XML, self-explanatory. This path will be used for all of the main operators. If you wish to load model such as ladder into the blend scene, you can select the directory to the XML file of the weapon, then Convert XML to OBJ.
+#### Model XML (OPTIONAL)
+Model XML is a model XML. If the model is animated along with the Dependencies XML (Ex. composite weapon or bike), you can direct the path to that specific XML if you wish to import bike animation or composite weapon animation.
 
 ## Animations Options
 This is the main operator for importing/exporting animation into the rig.
