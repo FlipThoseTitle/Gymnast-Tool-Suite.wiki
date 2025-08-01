@@ -16,4 +16,4 @@ along with explanations for every setting, and export option available to guide 
 ## Next Steps
 [Addon Installation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Installation)
 
-**This Wiki isn't refined yet, and may contain missing information or inproper formatting.**
+**This Wiki isn't refined and finalized yet, and may contain missing information or inproper formatting.**
