@@ -15,5 +15,9 @@ along with explanations for every setting, and export option available to guide 
 
 ## Next Steps
 [Addon Installation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Installation)
+[Preparing Game Assets](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Game-Asset-Preparation)
+[Understanding Nekki's Implementation of their system](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-Nekki's-system-works)
+[Learn how to Import/Export Animation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-Import-export-animations)
+[Learn how to create custom Model](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-create-custom-Model-XML)
 
 **This Wiki isn't refined and finalized yet, and may contain missing information or inproper formatting.**
