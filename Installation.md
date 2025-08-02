@@ -1,5 +1,6 @@
 To install the Gymnast Tool Suite addon:
- * Download the addon: [Download Gymnast Tool Suite Adoon](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/releases)
+ * Download the addon: [Download Gymnast Tool Suite Addon](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/releases)
+ * Download the Rig: [Download Gymnast Tool Suite's Rig](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/archive/refs/heads/main.zip)
  * Go into the blender preferences, by clicking on Main Header>Edit>Preferences
 
 <img width="312" height="315" alt="image" src="https://github.com/user-attachments/assets/2c868dba-2921-44a8-a775-53e3327ed98b" />
