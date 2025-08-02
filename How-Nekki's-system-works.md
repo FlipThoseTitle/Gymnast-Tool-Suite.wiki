@@ -95,3 +95,73 @@ Figures define the visual appearance or physical form of the model. They can tak
 ```
 <img width="112" height="143" alt="image" src="https://github.com/user-attachments/assets/d9966695-e10b-4050-9703-76f3f46cdc45" />
 
+### Model Types
+Generally, models fall into two categories:
+1. Standalone Models
+These models are standalone and self-contained. All nodes are defined within the same XML file, and no external references are required. Common for props like environmental objects. `(Ex. stool_3, ladder_8 in Vector)`
+2. Gear Model
+These are designed to attach to other models, typically a character skeleton. They mostly use `MacroNode` that reference external nodes from a skeleton.xml file, `(Ex. for attaching a helmet to a head, or a sword to a hand.)`
+
+### Skeleton Reference
+When a model contains ChildNode values like `NTop, NHeadS_1, etc.`, these are not defined in the model itself, but they are pointing to another file, typically `skeleton.xml`. These references allow the game to attach the model to the base character's skeleton. This referencing system is what allows things like gear and weapons to be created along with characters.
+
+## MacroNodes and LCC
+MacroNodes are a special type of node that derive their position dynamically based on other nodes they reference. These nodes are not independently positioned like regular `Node` types. Instead, they calculate their coordinates through barycentric coordinates, determined by:
+- `NodesCount` - The number of referenced ChildNodes.
+- `ChildNode1...4` - The names of the referenced nodes.
+- `LCC1...4` - The weight of each child node's influence on the MacroNode’s final position.
+
+MacroNodes are commonly used in gear, weapons, and other models meant to attach to external skeletons or objects (It can also be used in standalone model that references the node in itself). This allows the object to follow other parts of the model.
+
+### How the calculation works
+When rendering or interpreting the position of a MacroNode, its world coordinates are computed like this:
+```lua
+macro_X = child1.X * LCC1 + child2.X * LCC2 + child3.X * LCC3 + child4.X * LCC4
+macro_Y = child1.Y * LCC1 + child2.Y * LCC2 + child3.Y * LCC3 + child4.Y * LCC4
+macro_Z = child1.Z * LCC1 + child2.Z * LCC2 + child3.Z * LCC3 + child4.Z * LCC4
+```
+This formula changes slightly depending on `NodesCount`.
+
+#### Coordinate Types
+- 1 Node - `LCC1 = 1` (MacroNode copies position of that node)
+- 2 Nodes - Acts as a point on a line between nodes
+- 3 Nodes - Treated as a point on a triangle (2D barycentric)
+- 4 Nodes - Acts within a tetrahedron (3D barycentric)
+
+**Important Rule:**
+LCC values typically sum up to 1.0. The value for LCC can also be negative, which mean the position is outside the triangle/tetrahedron.
+
+#### Volume-Based Calculation Example
+To compute LCC values programmatically for tetrahedrons:
+```python
+def tetrahedron_volume(p1, p2, p3, p4):
+    u = p2 - p1
+    v = p3 - p1
+    w = p4 - p1
+    return (u.x * (v.y * w.z - v.z * w.y) -
+            u.y * (v.x * w.z - v.z * w.x) +
+            u.z * (v.x * w.y - v.y * w.x)) / 6.0
+```
+```python
+def calculate_lcc(macro_pos, p1, p2, p3, p4):
+    V = tetrahedron_volume(p1, p2, p3, p4)
+    if V == 0:
+        return [0.25, 0.25, 0.25, 0.25]  # fallback
+    return [
+        tetrahedron_volume(macro_pos, p2, p3, p4) / V,
+        tetrahedron_volume(p1, macro_pos, p3, p4) / V,
+        tetrahedron_volume(p1, p2, macro_pos, p4) / V,
+        tetrahedron_volume(p1, p2, p3, macro_pos) / V
+    ]
+```
+**Example:**
+```xml
+<MacroNode33 Type="MacroNode" X="10" Y="50" Z="40" Mass="2.53"
+  NodesCount="3"
+  ChildNode1="Node7" ChildNode2="NPivot" ChildNode3="Node8"
+  LCC1="0.5" LCC2="0.5" LCC3="0" />
+```
+- This node lies halfway between **Node7** and **NPivot**.
+- `Node8` contributes nothing since `LCC3 = 0`.
+
+<img width="685" height="506" alt="image" src="https://github.com/user-attachments/assets/fa045379-5ee6-4acf-bd37-e729cc1faff3" />
