@@ -104,4 +104,4 @@ You can then edit this to make it the same hitboxes as the weapon:
 
 <img width="155" height="200" alt="image" src="https://github.com/user-attachments/assets/1dad27ac-63ed-4c7d-b275-b2c40fd6cc5d" />
 
-
+9. It is now ready to be exported out.
