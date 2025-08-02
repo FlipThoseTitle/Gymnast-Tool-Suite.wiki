@@ -32,6 +32,16 @@ Instead of exporting the animation in a .bin file, it will export the animation 
 If enabled, when importing the animations, it will mirror the rig accordingly to the selected Axis.
 - Axis: X, Y, Z
 
+Original:
+
+<img width="355" height="418" alt="image" src="https://github.com/user-attachments/assets/cae02931-5914-4e22-8d78-5cb2c6652c76" />
+
+
+Mirror Z:
+
+<img width="350" height="363" alt="image" src="https://github.com/user-attachments/assets/0f3a00db-2afe-4992-b6f5-b910104ed3f7" />
+
+
 ### Armature
 #### Use Armature
 Normally, the animation import will set the UV Sphere's position. If Use Armatuer is enabled, it will use the armature instead of node. If true, will show the following options:
