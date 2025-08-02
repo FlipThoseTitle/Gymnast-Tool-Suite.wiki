@@ -66,3 +66,42 @@ We're going to be making a model that will be a usable gear. Things such as helm
 
 2. Select the model xml for the model path. I will be using `weapon_machete.xml` as an example:
 <img width="334" height="82" alt="image" src="https://github.com/user-attachments/assets/f1107466-8730-4e33-8241-0d18cb89d521" />
+
+3. After you've selected the XML, press Convert XML to OBJ to import the model over to blender scene.
+<img width="656" height="591" alt="image" src="https://github.com/user-attachments/assets/4e3b9fef-c4ea-4797-9b23-5ecc7a975a8a" />
+
+4. As you can see, the weapon is merged into two shapes, we can edit it right away. But when we're trying to attach the machete to the Weapon Nodes, we need to separate it. There's two way of doing this:
+  - Manual - Go into Edit Mode > Select one side of the weapon > Right click, Separate Selection:
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/1493efe2-1d32-4825-b055-a5af490d0dc7" />
+
+  - By Vertex Group - Import Settings allow you to automatically create the Vertex Group based on the ChildNode of the MacroNode:
+<img width="550" height="322" alt="image" src="https://github.com/user-attachments/assets/5484acd8-b189-4142-889f-4db1490d3e61" />
+<img width="357" height="278" alt="image" src="https://github.com/user-attachments/assets/f76f3bc6-07dc-4da8-a4c2-cf1d5980a3e3" />
+
+5. For this example, I will be separating both of the weapon into separate part.
+6. When we're ready to export, head over to the export settings and change the type to `Weapon`. This is the configuration:
+<img width="330" height="260" alt="image" src="https://github.com/user-attachments/assets/ff477f85-bda9-4b4a-9c40-d3d521b4e19d" />
+
+**Note: For Shadow Fight 2, any node with suffix like _2 means that it's the right side. This is the opposite for Vector**
+
+7. Now what's a weapon if it cannnot attack? That's why we needed to also add an Attack Edges.
+<img width="330" height="114" alt="image" src="https://github.com/user-attachments/assets/bb5737ce-b2ae-4931-9bae-06fd050ed3ea" />
+
+8. We need to add edge to the weapon, there are two ways to do this:
+  - **Import Edges** - We can import the edges of the weapon itselves, which contains the AttackEdge for us:
+<img width="224" height="364" alt="image" src="https://github.com/user-attachments/assets/9c61a51b-884f-4a36-8cd3-e69ffce290e7" />
+<img width="568" height="158" alt="image" src="https://github.com/user-attachments/assets/fa960835-3f0a-4e7b-b17c-8faf65e3e308" />
+
+ We can select the middle edge, and then separate it into a different mesh, and use that as our weapon edge:
+
+<img width="173" height="260" alt="image" src="https://github.com/user-attachments/assets/57766d91-82a6-4e45-99d5-77282b614501" />
+<img width="534" height="358" alt="image" src="https://github.com/user-attachments/assets/8a9ae42c-359e-42c1-acc0-a173ae4d5f64" />
+
+  - **Manual** - We can add our own mesh, by going into Add > Mesh > Single Vert > Add Single Vert
+<img width="602" height="301" alt="image" src="https://github.com/user-attachments/assets/89ba6d69-0e85-45d7-be65-c77779b53fee" />
+
+You can then edit this to make it the same hitboxes as the weapon:
+
+<img width="155" height="200" alt="image" src="https://github.com/user-attachments/assets/1dad27ac-63ed-4c7d-b275-b2c40fd6cc5d" />
+
+
