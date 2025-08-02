@@ -37,7 +37,7 @@ A `.bin` file starts with an integer indicating how many animation frames it con
 Each 3D vector is stored as three consecutive 32-bit floats (12 bytes per node). The total number of nodes per frame may vary.
 
 #### Decompilation into `.bindec`
-When decompiled using Gymnast Tool Suite addon, a `.bin` file is transformed into a .bindec text file for easier inspection. The output format looks like this:
+When decompiled using Gymnast Tool Suite addon, a `.bin` file is transformed into a .bindec text file for inspection. The output format looks like this:
 ```csharp
 Binary blocks count: 3
 [2]{215.5238,-270.98767,8.279226}{219.54662,-269.18976,-8.65719}END
