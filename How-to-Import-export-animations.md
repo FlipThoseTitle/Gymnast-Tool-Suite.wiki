@@ -31,4 +31,4 @@ There are cases where the `.bin` file animation is also animated along with a ce
 
 3. Press Import Animation, select the .bin animation that you wish to import to the rig.
 
-Important: the Model may need a set-up, which you can find the guide for here:
+**Important: the Model may need a set-up, which you can find the guide for here:**
