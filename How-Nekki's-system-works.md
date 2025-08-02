@@ -26,7 +26,29 @@ The animations in the .bin file are usually animated at 20 FPS. Setting `MidFram
 
 <img width="280" height="209" alt="image" src="https://github.com/user-attachments/assets/a5ca04c8-3173-4453-a6ed-c6d49d54d248" />
 
+### Binary File
+`.bin` files are binary data used to store frame-based animation data for vertices. Each file defines a sequence of frames, where each frame contains a number of 3D positions (nodes) that represent various points on the character’s body during that frame.
 
+A `.bin` file starts with an integer indicating how many animation frames it contains. Each frame consists of:
+- A header byte
+- An integer representing how many 3D nodes (coordinate sets) exist in that frame
+- A series of 3D vectors in {x, y, z} format — one for each node
 
+Each 3D vector is stored as three consecutive 32-bit floats (12 bytes per node). The total number of nodes per frame may vary.
 
+#### Decompilation into `.bindec`
+When decompiled using Gymnast Tool Suite addon, a `.bin` file is transformed into a .bindec text file for easier inspection. The output format looks like this:
+```csharp
+Binary blocks count: 3
+[2]{215.5238,-270.98767,8.279226}{219.54662,-269.18976,-8.65719}END
+[2]{244.95244,-274.1817,8.585417}{249.96881,-273.00156,-8.122724}END
+[2]{274.55316,-277.65775,8.659565}{280.60315,-276.83054,-7.740538}END
+```
+- `Binary blocks count:` indicates the total number of frames in the animation.
+- Each line corresponds to a single frame.
+- The number in square brackets `[n]` tells how many nodes are present in that frame.
+- Each `{x, y, z}` entry is a node's 3D position.
+- `END` marks the end of the frame's data.
 
+**Note:**
+- The number of nodes can differ between frames, but for consistent animations (e.g., character rigs), the count should generally remain constant. For example, Vector’s character uses 46 nodes per frame, and Shadow Fight 2's character uses 67 nodes per frame.
