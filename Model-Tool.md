@@ -100,3 +100,49 @@ Specify node-cloth based on the assigned vertices in object's Vertex Group. If e
 - Cloth Group - Specified Vertex Group that will be referenced as the cloth node.
 
 #### Childnode _**(WORK IN PROGRESS)**_
+
+## Object Settings
+<img width="329" height="224" alt="image" src="https://github.com/user-attachments/assets/c8d38df1-7b2a-4e0c-88f7-775e737d82e5" />
+
+Object settings is where you will be able to attach a certain model. Setting the origin or adding constraint to it. For example; attaching the body armor to the character in `.blend` scene.
+
+There are 6 type of model:
+- Model
+- Head Gear
+- Body Gear
+- Foot Gear
+- Weapon
+- Ranged
+
+Each of these types has their own setting.
+
+### Set Origin
+- Change the origin's location of the selected object and apply a ChildOf Constraint.
+  * Origin - The object position to set to the selected object's origin
+
+### Add Constraint
+- Add a `Damped Track` and `Copy Location` Constraint to the Object. The first selected Object will be Z and second will be Y
+
+### Use Existing OBJ
+- When importing Nekki's Model, the `LCC`s will already be applied to the `MacroNode`. This make it so that when:
+  * **Enabled** - Set Origin Alignment and Constraint to the Model will not change its position visually.
+  * **Disabled** - Set Model's alignment and constraint will change its position and orientation (Used for Model that's not attached originally).
+
+### Flipped
+- Whether or not the damped track should be flipped. Normally, Vector and SF2 rig has swapped side,
+  * 1 will be swapped with 2 (Ex. `NAnkle_1` --> `NAnkle_2)`
+  * **Vector = True, SF2 = False**
+
+### Top | Middle | Bottom (Body Gear)
+Top, Middle, Bottom consists of three options being Chest, Stomach and Hip. These specify which body part will be the base for certain section of the body gear.
+
+## Miscellaneous
+### Offset
+#### Start Node
+- Starting number of node
+
+#### Start Edge
+- Starting number of edge
+
+#### Start Tri
+- Starting number of triangle figures.
