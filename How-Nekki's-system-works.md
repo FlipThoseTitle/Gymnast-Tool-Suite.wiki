@@ -52,3 +52,46 @@ Binary blocks count: 3
 
 **Note:**
 - The number of nodes can differ between frames, but for consistent animations (e.g., character rigs), the count should generally remain constant. For example, Vector’s character uses 46 nodes per frame, and Shadow Fight 2's character uses 67 nodes per frame.
+
+## Model
+Models in Vector and Shadow Fight 2 are stored in a custom XML format rather than common 3D model formats like .obj or .fbx. Each model is composed of Nodes, Edges, and Figures.
+
+### Nodes
+Nodes define points in space which is essentially vertices, and are sometimes animated by the `.bin` file. There are two key types of nodes:
+- **Node** - These are the regular nodes that exist in the scene and have fixed positions. They're used to define the base skeleton or mesh structure.
+```xml
+<NTop Type="Node" X="-20.5" Y="283.4" Z="7.3" />
+<NHead Type="Node" X="-21.0" Y="261.5" Z="6.2" />
+```
+
+- **MacroNode** - Unlike standard nodes, MacroNodes do not have a fixed position. Instead, they calculate their position based on other nodes using ChildNode references and LCC values. This is often used to have node on the model `(Ex. caps, armor, clothing)` that move with the skeleton.
+```xml
+<Cap-MacroNode201 Type="MacroNode"
+  NodesCount="3"
+  ChildNode1="NTop" ChildNode2="NHeadS_1" ChildNode3="NHeadF"
+  LCC1="0.2" LCC2="0.4" LCC3="0.4" />
+```
+This MacroNode blends its position between three other nodes, meaning it follows the movement of those nodes in real time. The more a ChildNode contributes to the LCC, the more influence it has over the MacroNode's final position.
+
+### Edges
+Edges are connections between nodes and are often used to simulate rigid links between parts of the model. They can also define constraints or collision geometry.
+```xml
+<WEAPON_STAFF-Edge14 Type="Edge" Node1="..." Node2="..." Length="..." Radius="4" />
+```
+Edges are optional and may not appear in all models.
+
+### Figures
+Figures define the visual appearance or physical form of the model. They can take the form of:
+- **Triangles** - For mesh-like elements using nodes as vertices.
+```xml
+<Triangle-1 Type="Triangle" Node1="MacroNode202" Node2="NHeadS_1" Node3="MacroNode201" />
+```
+<img width="249" height="225" alt="image" src="https://github.com/user-attachments/assets/84f9010a-3bd1-4857-9fd0-7ef83c1955a0" />
+
+
+- **Capsules** - For physical proxies or simplified collision shapes, often tied to edges.
+```xml
+<WEAPON_STAFF-Capsule_Edge14_1 Type="Capsule" Edge="WEAPON_STAFF-Edge14" Radius1="4" Radius2="4" />
+```
+<img width="112" height="143" alt="image" src="https://github.com/user-attachments/assets/d9966695-e10b-4050-9703-76f3f46cdc45" />
+
