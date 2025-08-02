@@ -20,7 +20,7 @@ There are two different type of importing, which we will be going over:
 - Attached Model - `Ex. weapon_sword, helm_cap`
 
 ### Standalone Model
-1. Select the model xml for the model path. `(Ex. ladder_8.xml, stool_3.xml)`. I will be using bike.xml as an example.
+1. Select the model xml for the model path. `(Ex. ladder_8.xml, stool_3.xml)`. I will be using `bike.xml` as an example.
 <img width="332" height="92" alt="image" src="https://github.com/user-attachments/assets/e9ee3301-fa1a-4411-b58e-f096a2dd4004" />
 
 2. After you've selected the XML, press Convert XML to OBJ to import the model over to blender scene.
@@ -48,4 +48,21 @@ We're going to be making a model that will be a usable gear. Things such as helm
 1. Select the skeleton xml for the dependencies path. `(0. xml For Vector, skeleton.xml for SF2)`
 <img width="331" height="85" alt="image" src="https://github.com/user-attachments/assets/1425f86b-9e52-4ae3-9c96-6abfc57fb766" />
 
-2. 
+2. Select the model xml for the model path. I will be using `helm_gabled.xml` as an example:
+<img width="333" height="87" alt="image" src="https://github.com/user-attachments/assets/e0d8bd18-de0b-4273-b61e-d54d6a0bc4d9" />
+
+3. After you've selected the XML, press Convert XML to OBJ to import the model over to blender scene.
+<img width="571" height="444" alt="image" src="https://github.com/user-attachments/assets/0836ee0d-9299-450f-b9e6-c5da40f7a6c6" />
+
+4. We're going to make some changes to the tip of the helmet:
+<img width="226" height="257" alt="image" src="https://github.com/user-attachments/assets/149ea12e-6c9f-44aa-81c7-5b0c32f6fc40" />
+
+5. Set-up the export settings, this is our final configuration which is ready to be exported out:
+<img width="324" height="203" alt="image" src="https://github.com/user-attachments/assets/f74f2b2f-b381-4fcd-ab5a-e24209f49a8c" />
+
+#### Weapon
+1. Select the skeleton xml for the dependencies path. `(0. xml For Vector, skeleton.xml for SF2)`
+<img width="331" height="85" alt="image" src="https://github.com/user-attachments/assets/1425f86b-9e52-4ae3-9c96-6abfc57fb766" />
+
+2. Select the model xml for the model path. I will be using `weapon_machete.xml` as an example:
+<img width="334" height="82" alt="image" src="https://github.com/user-attachments/assets/f1107466-8730-4e33-8241-0d18cb89d521" />
