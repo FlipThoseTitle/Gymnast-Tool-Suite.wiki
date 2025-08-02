@@ -12,3 +12,4 @@
 
 ## Guide
 - [How to import/export animations](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-Import-export-animations)
+- [How to create custom Model](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-create-custom-Model-XML)
