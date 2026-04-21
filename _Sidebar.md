@@ -8,7 +8,6 @@
 ## Tool Information
 - [Animation Tool](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Animation-Tool)
 - [Model Tool](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Model-Tool)
-- [XML Tool](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/XML-Tool)
 
 ## Guide
 - [How to import/export animations](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-Import-export-animations)
