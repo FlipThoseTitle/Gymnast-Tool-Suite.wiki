@@ -29,7 +29,7 @@ This is the documentation for Gymnast Tool Suite and aims to help make the most 
 
 Along with explanations for each of its features, this wiki will provide guidance throughout the entire process of creating an animations and models by walking you through everything, from getting familiar with the UI and learning what each tool does, and eventually integrating your finished content into the game. This makes it easier to follow along and understand what you need to do at each stage of the modding process.
 
-<img width="931" height="780" alt="Cascadeur" src="https://github.com/user-attachments/assets/864d049e-f03b-4d47-9d50-9cd8ba8fa207" />
+<img width="931" height="550" alt="Cascadeur" src="https://github.com/user-attachments/assets/864d049e-f03b-4d47-9d50-9cd8ba8fa207" />
 
 ## Next Steps
 - [Addon Installation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Installation)
