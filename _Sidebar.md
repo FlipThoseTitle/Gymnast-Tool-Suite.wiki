@@ -1,6 +1,7 @@
 ## Getting Started
 - [Home](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki)
 - [Installation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Installation)
+- [Getting Familiar](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Getting-Familiar)
 - [How Nekki's System works?](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-Nekki's-system-works)
 
 
