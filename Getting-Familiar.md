@@ -19,13 +19,13 @@ For now, you can open up the No Armature Blender scene for your selected games. 
 
 Blender's interface can be very confusing for those who have never used the program before, but the basic structure is laid out like in the pictures:
 
-- Mode - An interaction mode, there exists multiple mode, but the main one we'll be using is Object Mode, Edit Mode, and Pose Mode. Object Mode is for interacting with object in the scene generally. Edit Mode is for editing mesh or rig. Pose Mode is for animating.
-- Workspaces - Workspaces is a tab that allows you to quickly change your layout based on the current thing you wanted to do. Such as animating or creating mesh.
-- Tool Bars - This bar is used for changing your tool, such as Moving, Rotating, and Scaling.
-- Timeline - This is the main gist for animating anything in your scene.
-- Side Panel - If this panel does not show up, you can press `N` on your keyboard to bring this panel to show up. This is used to inspect things like object's position, condition, or any installed add-ons that uses this panel.
-- Hierarchy - Hierarchy is a list of object that is currently in our scenes.
-- Properties - This properties is used to inspect object's specific properties, such as how it would render in the scene, what color will the mesh be, etc. But is also used to change the scene's settings and such.
+- **Mode** - An interaction mode, there exists multiple mode, but the main one we'll be using is Object Mode, Edit Mode, and Pose Mode. Object Mode is for interacting with object in the scene generally. Edit Mode is for editing mesh or rig. Pose Mode is for animating.
+- **Workspaces** - Workspaces is a tab that allows you to quickly change your layout based on the current thing you wanted to do. Such as animating or creating mesh.
+- **Tool Bars** - This bar is used for changing your tool, such as Moving, Rotating, and Scaling.
+- **Timeline** - This is the main gist for animating anything in your scene.
+- **Side Panel** - If this panel does not show up, you can press `N` on your keyboard to bring this panel to show up. This is used to inspect things like object's position, condition, or any installed add-ons that uses this panel.
+- **Hierarchy** - Hierarchy is a list of object that is currently in our scenes.
+- **Properties** - This properties is used to inspect object's specific properties, such as how it would render in the scene, what color will the mesh be, etc. But is also used to change the scene's settings and such.
 
 For a better guidance, I recommend visiting this tutorial guide made by Blender Guru: [Beginner Blender Tutorial (2026)](https://www.youtube.com/watch?v=z-Xl9tGqH14)
 
