@@ -15,7 +15,7 @@ Nekki uses a node-based animation system, where each node represents a single po
 ### Moves XML
 Moves XML is a configuration file that controls how the character animation works in the game. This allows modders to create custom animation and set up other configuration.
 
-### [Vector's Moves_New Documentation](https://docs.google.com/document/d/1neUsaMNYlNutnzWY1ld-H6vudbvDw2J0DAUkf0BSIlM/edit?usp=sharing)
+### [Vector's Moves Documentation](https://docs.google.com/document/d/1neUsaMNYlNutnzWY1ld-H6vudbvDw2J0DAUkf0BSIlM/edit?usp=sharing)
 
 ### Frame Rate and Interpolation
 Animations stored in `.bin` file is fixed at a 20 FPS The animation is then interpolated to 60 FPS in-game. This means the animation must be animated at 20 FPS for the speed to be correct. Additionally, the moves file usually contains the attribute config called "MidFrames" that allows you to correct the animation playback. MidFrames defines the number of interpolation (or buffer) frames inserted between each keyframe of the animation from the .bin file.
