@@ -33,7 +33,6 @@ Along with explanations for each of its features, this wiki will provide guidanc
 
 ## Next Steps
 - [Addon Installation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Installation)
-- [Preparing Game Assets](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/Game-Asset-Preparation)
 - [Understanding Nekki's Implementation of their system](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-Nekki's-system-works)
 - [Learn how to Import/Export Animation](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-Import-export-animations)
 - [Learn how to Create Custom Model](https://github.com/FlipThoseTitle/Gymnast-Tool-Suite/wiki/How-to-create-custom-Model-XML)
